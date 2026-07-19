@@ -6,6 +6,7 @@ Personal Homebrew tap for [justmalhar](https://github.com/Justmalhar)'s CLI tool
 
 ```
 brew tap justmalhar/tap
+brew trust justmalhar/tap   # one-time: required for any non-core tap on newer Homebrew
 brew install portkill
 ```
 
